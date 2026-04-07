@@ -1,0 +1,19 @@
+{
+  "name": "plagiarism-detector-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Compiler-based code plagiarism detector API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "esprima": "^4.0.1",
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.2",
+    "web-tree-sitter": "^0.25.10",
+    "tree-sitter-wasms": "^0.1.13"
+  }
+}
